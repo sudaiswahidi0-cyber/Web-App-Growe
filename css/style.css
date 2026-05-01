@@ -188,3 +188,27 @@ img {
 .video-content .video-preview {
   margin-bottom: 20px;
 }
+
+.Testimonials {
+  padding: 40px 0;
+}
+.Testimonials .Testimonials-heading {
+  width: 700px;
+  margin-bottom: 40px;
+}
+.Testimonials .Testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+.card {
+  padding: 20px;
+  color: var(--dark-color);
+  background-color: var(--bg-color);
+  border-radius: 10px;
+}
+
+.Testimonials .card p:nth-child(2) {
+  margin-top: 30px;
+  font-weight: bold;
+}

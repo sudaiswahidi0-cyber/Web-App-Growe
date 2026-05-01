@@ -28,4 +28,14 @@
     width: 100%;
     margin: 2px;
   }
+
+  .Testimonials .Testimonials-heading {
+    text-align: center;
+    width: 100%;
+  }
+}
+
+.Testimonials .Testimonials-grid {
+  display: grid;
+  grid-template-columns: 1fr;
 }
