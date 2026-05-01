@@ -41,4 +41,8 @@
   .Pricing .Pricing-Grid {
     grid-template-columns: 1fr;
   }
+  .footer .footer-grid {
+    grid-template-columns: 1fr;
+    justify-content: center;
+  }
 }
