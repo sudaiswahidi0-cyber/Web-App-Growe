@@ -5,4 +5,27 @@
   .Humberage {
     display: block;
   }
+  .Hero .container {
+    background-image: url(/images/hero-bg-mobile.png);
+    background-repeat: no-repeat;
+    height: 700px;
+    background-size: 350px 400px;
+    background-position: bottom;
+  }
+  .Hero-heading {
+    width: 100%;
+  }
+  .text-xxl {
+    text-align: center;
+    font-size: 2rem;
+  }
+  .Hero-text {
+    width: 100%;
+    text-align: center;
+  }
+  .btn {
+    display: block;
+    width: 100%;
+    margin: 5px;
+  }
 }
