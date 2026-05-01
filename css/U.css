@@ -1,0 +1,70 @@
+.btn {
+  display: inline-block;
+  padding: 13px 20px;
+  background-color: var(--dark-color);
+  color: var(--bg-color);
+  border-radius: 10px;
+  text-align: center;
+  cursor: pointer;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.15s ease-in;
+}
+.text-xxl {
+  font-size: 3rem;
+  line-height: 1.4;
+  font-weight: 600;
+  margin: 40px 0 20px;
+}
+.text-xl {
+  font-size: 2.2rem;
+  line-height: 1.4;
+  font-weight: 600;
+  margin: 40px 0 20px;
+}
+.text-lg {
+  font-size: 1.8rem;
+  line-height: 1.4;
+  font-weight: normal;
+  margin: 30px 0 20px;
+}
+.text-md {
+  font-size: 1.2rem;
+  line-height: 1.4;
+  font-weight: normal;
+  margin: 20px 0 10px;
+}
+.text-sm {
+  font-size: 0.9rem;
+  line-height: 1.4;
+  font-weight: normal;
+  margin: 10px 0 50px;
+}
+
+.btn-primary {
+  background-color: var(--primary-color);
+  color: var(--bg-color);
+}
+.btn-dark {
+  color: var(--bg-color);
+  background-color: var(--dark-color);
+}
+.btn-block {
+  width: 100%;
+  display: block;
+}
+.bg-black {
+  background-color: var(--dark-color);
+  color: var(--bg-color);
+}
+
+.bg-dark-light {
+  background-color: var(--button-color);
+  color: var(--bg-color);
+}
+.card {
+  padding: 20px;
+  color: var(--dark-color);
+  background-color: var(--bg-color);
+  border-radius: 10px;
+}
