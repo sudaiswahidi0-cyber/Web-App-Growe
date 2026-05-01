@@ -1,0 +1,162 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary-color: #4891ff;
+  --light-color: #f4f4f6;
+  --dark-color: #111;
+  --bg-color: #ffff;
+  --button-color: #333;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: var(--bg-color);
+  font-size: 16px;
+  line-height: 1.6;
+}
+ul {
+  list-style-type: none;
+}
+a {
+  text-decoration: none;
+  color: var(--button-color);
+}
+img {
+  max-width: 100%;
+}
+
+.container {
+  max-width: 1100px;
+  padding: 0 15px;
+  margin: 0 auto;
+}
+.container-sm {
+  max-width: 800px;
+  padding: 0 15px;
+  margin: 0 auto;
+}
+
+.Navbar {
+  padding: 20px;
+  background-color: var(--bg-color);
+}
+.Navbar .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.main-list ul {
+  display: flex;
+}
+.Navbar ul li a {
+  padding: 10px 20px;
+  font-weight: 600;
+  display: block;
+  transition: ease-in-out 0.15s;
+}
+
+.main-list ul li a:hover {
+  color: var(--primary-color);
+}
+.btn {
+  display: inline-block;
+  padding: 13px 20px;
+  background-color: var(--dark-color);
+  color: var(--bg-color);
+  border-radius: 10px;
+  text-align: center;
+  cursor: pointer;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.15s ease-in;
+}
+
+.main-list .btn:hover {
+  color: var(--bg-color);
+  background-color: #4891ff;
+}
+.Humberage {
+  display: none;
+}
+.icon {
+  width: 30px;
+  height: 3px;
+  background-color: #111;
+  margin: 5px;
+  border-radius: 40px;
+}
+.Hero {
+  margin-bottom: 50px;
+}
+.Hero-heading {
+  width: 70%;
+}
+.Hero-text {
+  width: 70%;
+  margin-bottom: 20px;
+}
+
+.Hero .container {
+  background-image: url(/images/hero-bg.png);
+  background-repeat: no-repeat;
+  background-position: center bottom;
+  background-size: contain;
+  height: 600px;
+}
+.text-xxl {
+  font-size: 3rem;
+  line-height: 1.4;
+  font-weight: 600;
+  margin: 40px 0 20px;
+}
+.text-xl {
+  font-size: 2.2rem;
+  line-height: 1.4;
+  font-weight: 600;
+  margin: 40px 0 20px;
+}
+.text-lg {
+  font-size: 1.8rem;
+  line-height: 1.4;
+  font-weight: normal;
+  margin: 30px 0 20px;
+}
+.text-md {
+  font-size: 1.2rem;
+  line-height: 1.4;
+  font-weight: normal;
+  margin: 20px 0 10px;
+}
+.text-sm {
+  font-size: 0.9rem;
+  line-height: 1.4;
+  font-weight: normal;
+  margin: 10px 0 50px;
+}
+
+.btn-primary {
+  background-color: var(--primary-color);
+  color: var(--bg-color);
+}
+.btn-dark {
+  color: var(--bg-color);
+  background-color: var(--dark-color);
+}
+.btn-block {
+  width: 100%;
+  display: block;
+}
+
+.Hero .btn-primary:hover {
+  background-color: var(--button-color);
+  color: var(--bg-color);
+}
+
+.Hero .btn-dark:hover {
+  background-color: var(--light-color);
+  color: var(--dark-color);
+}
